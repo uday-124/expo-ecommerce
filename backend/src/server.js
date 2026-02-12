@@ -15,7 +15,7 @@ if(ENV.NODE_ENV === "production"){
     app.use(express.static(path.join(__dirname, "../admin/dist")));
 
     app.get("/{*any}",(req,res) => {
-        res.sendFile(path.join(__dirname, "\Users\Uday pratap singh\Desktop\EXPO-ECOMMERCE\admin\dist\index.html"));
+        res.sendFile(path.join(__dirname, "/Users/Uday pratap singh/Desktop/EXPO-ECOMMERCE/admin/dist/index.html"));
     });
 }    
 
