@@ -1,8 +1,8 @@
 import express from "express";
 import path from "path";
 import { clerkMiddleware } from '@clerk/express';
-import { ENV } from "./src/config/env.js";
-import { connectDB } from "./src/config/db.js";
+import { ENV } from "./config/env.js";
+import { connectDB } from "./config/db.js";
 
 const app = express();
 
